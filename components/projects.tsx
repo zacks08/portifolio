@@ -44,6 +44,19 @@ export default function Projects() {
   }, [])
 
   const projects: Project[] = [
+     {
+      title: "Controle do Fluxo de Trabalho",
+      description:
+        "Sistema automatizado para gerenciamento do corte a costura da industria testil.",
+      longDescription:
+        "Criei com foco em resolver problemas de negocio: automatizei o processo de controle do fluxo de trabalho da empresa,facilita a tomada de decisao e organizacao de dados para a prestaçao de contas com costureiras e mao de obra do corte.",
+      technologies: ["Node.js", "Express", "Prisma ORM", "MongoDB", "REST API"],
+      demo: "https://fly-production-control-f7000311.base44.app",
+      status: "completed",
+      year: "2025",
+      teamSize: "Individual",
+      role: "Criador da Solucao",
+    },
     {
       title: "API de Usuarios",
       description:

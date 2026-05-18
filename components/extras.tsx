@@ -83,6 +83,14 @@ export default function Extras() {
                     TI.
                   </p>
                 </div>
+                <div className="border-l-2 border-primary pl-4">
+                  <h4 className="font-semibold text-primary">Curso de Administração</h4>
+                  <p className="text-sm text-muted-foreground">Unifametro</p>
+                  <p className="text-xs text-muted-foreground mb-2">Janeiro 2026 - Dezembro 2030</p>
+                  <p className="text-sm">
+                    Cursando Administraçao,aprendendo sobre o mercado por inteiro,e sobre uma parte da contabilidade empresarial.
+                  </p>
+                </div>
               </CardContent>
             </Card>
           </TabsContent>

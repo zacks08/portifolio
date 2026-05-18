@@ -59,7 +59,7 @@ export default function About() {
                 <Brain className="h-5 w-5 text-primary" /> Objetivo
               </h3>
               <p>
-                Estou aberto a estagios ou oportunidades em gestao/vendas com foco em inovacao. Quero aplicar minha base tecnologica para otimizar processos comerciais, analisar dados de vendas e ajudar empresas a crescerem de forma inteligente.
+                Estou aberto a trabalhos ou oportunidades em gestao/vendas com foco em inovacao. Quero aplicar minha base tecnologica para otimizar processos comerciais, analisar dados de vendas e ajudar empresas a crescerem de forma inteligente.
               </p>
             </CardContent>
           </Card>

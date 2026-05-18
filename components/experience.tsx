@@ -33,6 +33,7 @@ export default function Experience() {
         "Desenvolvimento de sistemas web com Laravel 12, Node.js e React",
         "Criação de APIs REST, estruturação de banco de dados e otimização de performance",
         "Participação em projetos colaborativos com foco em entregas rápidas e escaláveis",
+        "Gestao do sistema de faturamento da pagar.me",
       ],
     },
     {
@@ -43,11 +44,12 @@ export default function Experience() {
         "Responsável pela folha de pagamento e automação de rotinas administrativas",
         "Criação de scripts e sistemas internos para controle de ponto e cálculos salariais",
         "Apoio nas estratégias digitais e gerenciamento do Instagram da marca",
+        "Criaçao de aplicativo para gestao de corte e costura da empresa",
       ],
     },
     {
       title: "Gerente de Pedidos e Desenvolvedor Interno",
-      company: "Restaurante Dona Nia",
+      company: "Restaurante Dona Nira",
       period: "Novembro 2025 - Atual",
       description: [
         "Controle e organização dos pedidos da cozinha, entregas e consumo local",
