@@ -28,12 +28,10 @@ export default function About() {
         <div>
           <h3 className="text-2xl font-semibold mb-4 text-primary">Perfil Profissional</h3>
           <p className="text-lg mb-6">
-            Sou desenvolvedor Back-End com experiência em Laravel 12, Node.js, React e Next.js, atuando no
-            desenvolvimento de sistemas completos, integrações de APIs e otimização de desempenho.
+            Sou movido por resultados. Com base tecnica em programacao e fogo no peito para vendas e gestao, conecto o melhor dos dois mundos: entendo de dados, automacao e tecnologia, mas meu foco e fazer o negocio crescer.
           </p>
           <p className="text-lg mb-6">
-            Tenho perfil de liderança, pensamento analítico e facilidade para trabalhar com metodologias ágeis. Busco
-            sempre aprimorar meus conhecimentos e aplicar tecnologia para resolver problemas reais de forma eficiente.
+            Atualmente curso Administracao na UNIFAMETRO e busco oportunidades onde eu possa aplicar tecnologia para otimizar processos comerciais e ajudar times de vendas a atingirem metas.
           </p>
           <div className="flex flex-col gap-3 text-muted-foreground">
             <div className="flex items-center gap-2">
@@ -61,30 +59,27 @@ export default function About() {
                 <Brain className="h-5 w-5 text-primary" /> Objetivo
               </h3>
               <p>
-                Atuar na área de tecnologia e gestão, seja como Desenvolvedor Back-End, gerente de processos ou vendedor
-                de soluções tecnológicas. Busco crescer profissionalmente, aplicando meus conhecimentos técnicos e de
-                liderança para gerar resultados concretos e contribuir para o crescimento da empresa.
+                Estou aberto a estagios ou oportunidades em gestao/vendas com foco em inovacao. Quero aplicar minha base tecnologica para otimizar processos comerciais, analisar dados de vendas e ajudar empresas a crescerem de forma inteligente.
               </p>
             </CardContent>
           </Card>
           <Card>
             <CardContent className="p-6">
               <h3 className="text-xl font-semibold mb-2 flex items-center gap-2">
-                <Brain className="h-5 w-5 text-primary" /> Visão
+                <Brain className="h-5 w-5 text-primary" /> Diferencial
               </h3>
               <p>
-                Criar soluções tecnológicas que impactem positivamente a vida das pessoas, combinando inovação e design.
+                Entendo de tecnologia e sei vender. Combino conhecimento tecnico com visao comercial para gerar resultados.
               </p>
             </CardContent>
           </Card>
           <Card>
             <CardContent className="p-6">
               <h3 className="text-xl font-semibold mb-2 flex items-center gap-2">
-                <Brain className="h-5 w-5 text-primary" /> Missão
+                <Brain className="h-5 w-5 text-primary" /> Foco
               </h3>
               <p>
-                Desenvolver habilidades técnicas e empreendedoras para transformar ideias em produtos reais e
-                escaláveis.
+                Usar dados e automacao para ajudar times de vendas a baterem metas e empresas a crescerem.
               </p>
             </CardContent>
           </Card>
