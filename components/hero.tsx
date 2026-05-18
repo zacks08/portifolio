@@ -113,23 +113,35 @@ export default function Hero() {
         className={`max-w-3xl mx-auto transition-all duration-1000 ease-out ${isVisible ? "opacity-100" : "opacity-0 translate-y-10"}`}
       >
         <h1 className="text-4xl md:text-6xl font-bold mb-6">
-          Olá, eu sou <span className="text-primary">Isaac</span>
+          <span className="text-primary">Isaac de Sousa</span>
         </h1>
         <h2
           className={`text-xl md:text-2xl mb-8 text-muted-foreground transition-all duration-1000 delay-300 ${isVisible ? "opacity-100" : "opacity-0"}`}
         >
-          Estudante de Informática, Desenvolvedor e Empreendedor
+          Gestao, Vendas & Tecnologia
         </h2>
         <p
           className={`text-lg mb-10 max-w-2xl mx-auto transition-all duration-1000 delay-500 ${isVisible ? "opacity-100" : "opacity-0"}`}
         >
-          Transformando ideias em soluções tecnológicas inovadoras com foco em design, desenvolvimento e
-          empreendedorismo.
+          Estudante de Administracao na UNIFAMETRO. Ajudo empresas a venderem mais e melhor usando dados, automacao e tecnologia. Com formacao tecnica em Informatica e experiencia real em faturamento (API Pagar.me) e gestao de vendas.
         </p>
         <div
           className={`flex flex-col sm:flex-row gap-4 justify-center transition-all duration-1000 delay-700 ${isVisible ? "opacity-100" : "opacity-0"}`}
         >
           <Button
+            size="lg"
+            className="btn-pulse"
+            onClick={() => {
+              document.getElementById("contact")?.scrollIntoView({
+                behavior: "smooth",
+                block: "start",
+              })
+            }}
+          >
+            Vamos Conversar
+          </Button>
+          <Button
+            variant="outline"
             size="lg"
             className="btn-pulse"
             onClick={() => {
@@ -140,19 +152,6 @@ export default function Hero() {
             }}
           >
             Ver Projetos
-          </Button>
-          <Button
-            variant="outline"
-            size="lg"
-            className="btn-pulse"
-            onClick={() => {
-              document.getElementById("contact")?.scrollIntoView({
-                behavior: "smooth",
-                block: "start",
-              })
-            }}
-          >
-            Entre em Contato
           </Button>
         </div>
         <div

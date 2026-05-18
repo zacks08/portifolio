@@ -44,59 +44,72 @@ export default function Projects() {
   }, [])
 
   const projects: Project[] = [
-    {
-      title: "API de Usuários",
+     {
+      title: "Controle do Fluxo de Trabalho",
       description:
-        "API REST para cadastro, consulta, atualização e remoção de usuários, desenvolvida com Node.js, Express e Prisma ORM utilizando MongoDB.",
+        "Sistema automatizado para gerenciamento do corte a costura da industria testil.",
       longDescription:
-        "API completa com funcionalidades de CRUD para gerenciamento de usuários. Implementa cadastro, listagem com filtros (nome, email, idade), atualização e remoção de usuários. Desenvolvida com boas práticas de programação e documentação detalhada para facilitar o uso e manutenção.",
+        "Criei com foco em resolver problemas de negocio: automatizei o processo de controle do fluxo de trabalho da empresa,facilita a tomada de decisao e organizacao de dados para a prestaçao de contas com costureiras e mao de obra do corte.",
+      technologies: ["Node.js", "Express", "Prisma ORM", "MongoDB", "REST API"],
+      demo: "https://fly-production-control-f7000311.base44.app",
+      status: "completed",
+      year: "2025",
+      teamSize: "Individual",
+      role: "Criador da Solucao",
+    },
+    {
+      title: "API de Usuarios",
+      description:
+        "Sistema automatizado para gerenciamento de usuarios com foco em resolver problemas de cadastro e organizacao de dados.",
+      longDescription:
+        "Criei com foco em resolver problemas de negocio: automatizei o processo de cadastro, consulta e gestao de usuarios. API completa com filtros inteligentes (nome, email, idade) que facilita a tomada de decisao e organizacao de dados para equipes comerciais.",
       technologies: ["Node.js", "Express", "Prisma ORM", "MongoDB", "REST API"],
       github: "https://github.com/zacks08/node-usuarios",
       status: "completed",
       year: "2025",
       teamSize: "Individual",
-      role: "Desenvolvedor Full-Stack",
+      role: "Criador da Solucao",
     },
     {
       title: "API de Estoque de Produtos",
       description:
-        "API REST para cadastro, consulta, atualização e remoção de produtos em estoque, desenvolvida com Node.js, Express e Prisma ORM utilizando MongoDB.",
+        "Sistema automatizado para controle de estoque com foco em otimizar processos de gestao de produtos.",
       longDescription:
-        "Sistema completo de gerenciamento de estoque com funcionalidades CRUD para produtos. Implementa cadastro, listagem, consulta por ID, atualização e remoção de produtos. Inclui validações de segurança e suporte a filtros de consulta. Desenvolvida com foco em boas práticas e segurança de dados.",
+        "Automatizei o controle de estoque para resolver problemas reais de gestao de produtos. Sistema completo com validacoes de seguranca e filtros de consulta que ajuda times a terem visibilidade total do inventario e tomarem decisoes mais rapidas.",
       technologies: ["Node.js", "Express", "Prisma ORM", "MongoDB", "REST API"],
       github: "https://github.com/zacks08/node-estoque",
       status: "completed",
       year: "2025",
       teamSize: "Individual",
-      role: "Desenvolvedor Full-Stack",
+      role: "Criador da Solucao",
     },
     {
       title: "Armoni",
       description:
-        "Plataforma de personalização de moda com IA que recomenda roupas baseadas no estilo do usuário, clima e ocasião.",
+        "Startup de moda com IA que criei para resolver o problema de escolha de roupas, conectando usuarios a lojas parceiras.",
       longDescription:
-        "Startup desenvolvida em equipe durante o 2º ano do ensino médio. Como único desenvolvedor da equipe de 4 pessoas, criei um site completo com integração à NIA (IA personalizada via GPT) que monta outfits personalizados. O projeto incluiu apresentação em feira de startups e criação de presença digital completa.",
+        "Criei com foco em resolver problemas de negocio: uma plataforma que usa IA para recomendar looks e direciona usuarios para compra em lojas parceiras. Como unico desenvolvedor da equipe de 4 pessoas, liderei a parte tecnica enquanto aprendia sobre pitch, validacao de mercado e modelo de negocios.",
       technologies: ["HTML", "CSS", "JavaScript", "IA/GPT", "Design"],
       github: "https://github.com/zacks08/Armoni",
       demo: "https://armoni-six.vercel.app",
       status: "completed",
       year: "2024",
       teamSize: "4 pessoas",
-      role: "Desenvolvedor Full-Stack",
+      role: "Lider Tecnico & Co-fundador",
     },
     {
       title: "EXPOTEC",
       description:
-        "Landing page visual e impactante para feira de tecnologia, desenvolvida com foco em design atrativo para leigos em tecnologia.",
+        "Landing page de alto impacto visual criada para apresentar tecnologia de forma acessivel para leigos.",
       longDescription:
-        "Projeto desenvolvido individualmente para feira de curso da escola. Originalmente seria continuação da Armoni, mas devido ao baixo engajamento da equipe, precisei criar algo novo rapidamente. Isso me ensinou a importância de sempre ter um plano B e estar preparado para mudanças. O site tem design extremamente visual para prender a atenção de estudantes do 9º ano.",
+        "Criei com foco em resolver problemas de comunicacao: como apresentar tecnologia para quem nao entende de tecnologia? O resultado foi uma pagina extremamente visual que prendeu a atencao de estudantes do 9o ano. Este projeto me ensinou sobre adaptabilidade e a importancia de sempre ter um plano B.",
       technologies: ["HTML", "CSS", "Design Visual", "GitHub Pages"],
       github: "https://github.com/zacks08/soda_",
       demo: "https://zacks08.github.io/soda_/",
       status: "completed",
       year: "2024",
       teamSize: "Individual",
-      role: "Desenvolvedor & Designer",
+      role: "Criador & Designer",
     },
   ]
 
